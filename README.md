@@ -8,7 +8,7 @@ ARGON — комплексное приложение для Windows, объед
 
 ## Скачать ARGON
 
-[**Скачать ARGON VPN 0.10.30 для Windows (EXE)**](https://github.com/milindariver-star/argon-releases/releases/download/v0.10.30/ARGON-0.10.30-Setup.exe)
+[**Скачать ARGON VPN 0.10.31 для Windows (EXE)**](https://github.com/milindariver-star/argon-releases/releases/download/v0.10.31/ARGON-0.10.31-Setup.exe)
 
 [Актуальные релизы и обновления](https://github.com/milindariver-star/argon-releases/releases/latest)
 
@@ -29,7 +29,7 @@ ARGON — комплексное приложение для Windows, объед
 ## Установка
 
 1. Скачайте полный установщик по ссылке выше.
-2. Запустите установку. Для загрузки необходимого компонента sing-box потребуется интернет.
+2. Запустите установку. Для подключения и обновлений потребуется интернет.
 3. Откройте ARGON, выберите необходимые сервисы и настройте подключение. Для VPN-функций может потребоваться собственная VPN-подписка.
 
 Если ARGON уже установлен, воспользуйтесь разделом **Настройки → Общее → Проверить обновления**.
